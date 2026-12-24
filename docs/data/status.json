@@ -1,1 +1,1 @@
-{"attemptedAt":"2026-12-24T22:47","predictions":{"sourceAt":"2026-12-24T22:40","collected":96,"expected":100},"errors":["HOT100: fetch failed","39765727: fetch failed","38426197: fetch failed","3614360: fetch failed","39298775: fetch failed"],"errorCount":5}
+{"attemptedAt":"2026-12-24T22:51","predictions":{"sourceAt":"2026-12-24T22:50","collected":99,"expected":100},"errors":["예측 39298775: 미제공 또는 갱신 대기"],"errorCount":1}
