@@ -1,1 +1,1 @@
-{"attemptedAt":"2026-12-25T19:51","predictions":{"sourceAt":"2026-12-25T19:50","collected":96,"expected":100},"errors":["예측 4347674: 미제공 또는 갱신 대기","예측 7963662: 미제공 또는 갱신 대기","예측 33496587: 미제공 또는 갱신 대기","예측 37145732: 미제공 또는 갱신 대기"],"errorCount":4}
+{"attemptedAt":"2026-12-25T19:57","predictions":{"sourceAt":"2026-12-25T19:50","collected":96,"expected":100},"errors":["HOT100: fetch failed","7963662: fetch failed","33496587: fetch failed","37145732: fetch failed","4347674: fetch failed"],"errorCount":5}
