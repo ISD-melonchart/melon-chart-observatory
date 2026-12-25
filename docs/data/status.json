@@ -1,1 +1,1 @@
-{"attemptedAt":"2026-12-25T20:26","predictions":null,"errors":[],"errorCount":0}
+{"attemptedAt":"2026-12-25T20:31","predictions":{"sourceAt":"2026-12-25T20:30","collected":95,"expected":100},"errors":["예측 39765727: 미제공 또는 갱신 대기","예측 37375706: 미제공 또는 갱신 대기","예측 602939768: 미제공 또는 갱신 대기","예측 34657844: 미제공 또는 갱신 대기","예측 7963662: 미제공 또는 갱신 대기"],"errorCount":5}
