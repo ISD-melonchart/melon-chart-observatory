@@ -1,1 +1,1 @@
-{"attemptedAt":"2026-12-29T00:57","predictions":{"sourceAt":"2026-12-29T00:50","collected":87,"expected":100},"errors":["HOT100: fetch failed","602951446: fetch failed","602951447: fetch failed","603339939: fetch failed","603712837: fetch failed","39765727: fetch failed","603813508: fetch failed","602951449: fetch failed","602951452: fetch failed","602951444: fetch failed","602951445: fetch failed","602951453: fetch failed"],"errorCount":14}
+{"attemptedAt":"2026-12-29T01:01","predictions":null,"errors":["HOT100: HOT100 그래프 제공 대기"],"errorCount":1}
